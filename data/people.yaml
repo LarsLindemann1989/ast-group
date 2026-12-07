@@ -22,6 +22,12 @@
   url: https://scholar.google.com/citations?user=986hSjMAAAAJ&hl=en
   image: assets/saeed-masiha.jpg
   group: Postdoctoral researchers
+- name: Dženan Lapandić
+  role: Postdoctoral Researcher at ETH
+  interests: Model Predictive Control; Safe Motion Planning; Robust and Learning-Based Control; Multi-Agent Coordination; Autonomous Systems
+  url: https://lapandic.com/
+  image: assets/dzenan-lapandic.webp
+  group: Postdoctoral researchers
 - name: Omid Mirzaeedodangeh
   role: PhD Student at ETH
   interests: Interactive control among uncontrollable agents; uncertainty quantification in control
